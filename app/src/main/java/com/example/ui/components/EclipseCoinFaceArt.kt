@@ -14,13 +14,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.drawWithCache
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.clipPath
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -29,7 +29,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.sp
 import com.example.data.local.CoinSide
-import com.example.ui.theme.CrimsonCoronaColor
 import com.example.ui.theme.CrimsonCoronaTextColor
 import com.example.ui.theme.OutfitFontFamily
 import com.example.ui.theme.ShadowedMoonTextColor
@@ -109,6 +108,24 @@ private val TailsRimGradientColors =
     Color(0xFFFF3848),
     Color(0xFFBE123C),
     Color(0xFF1E020B),
+  )
+
+private val TailsCrescentGlowColors =
+  listOf(
+    Color(0xFFC81432),
+    Color(0xFF990D27),
+    Color(0xFF630718),
+    Color(0xFF2D020A),
+  )
+
+private val TailsPenumbraShadowStops =
+  arrayOf(
+    0.00f to Color(0xFF000000),
+    0.72f to Color(0xFF020001),
+    0.88f to Color(0xFF060103),
+    0.94f to Color(0xEB060103),
+    0.98f to Color(0x78060103),
+    1.00f to Color(0x00060103),
   )
 
 private val HeadsMoltenBloomSweepColors =
@@ -346,15 +363,22 @@ fun EclipseCoinFaceArt(
               radius = innerRadius * 1.32f,
             )
 
-          // Top small crimson crescent emblem on Tails
-          val emblemY = center.y - discRadius * 0.60f
-          val emblemR = (6.2f * sizeFactor).coerceAtLeast(3.2f)
-          val emblemTopLeft = Offset(center.x - emblemR, emblemY - emblemR)
-          val emblemSize = Size(emblemR * 2f, emblemR * 2f)
-          val emblemStroke =
-            Stroke(width = (2.0f * sizeFactor).coerceAtLeast(1.2f), cap = StrokeCap.Round)
-          val emblemGlowStroke =
-            Stroke(width = (3.6f * sizeFactor).coerceAtLeast(2.0f), cap = StrokeCap.Round)
+          val tailsDiscClip = Path().apply { addOval(Rect(center, innerRadius)) }
+          val tailsCrescentBrush =
+            Brush.radialGradient(
+              colors = TailsCrescentGlowColors,
+              center = Offset(center.x - innerRadius * 0.56f, center.y - innerRadius * 0.26f),
+              radius = innerRadius * 1.55f,
+            )
+          val tailsPenumbraCenter =
+            Offset(center.x + innerRadius * 0.33f, center.y + innerRadius * 0.15f)
+          val tailsPenumbraRadius = innerRadius * 0.97f
+          val tailsPenumbraBrush =
+            Brush.radialGradient(
+              colorStops = TailsPenumbraShadowStops,
+              center = tailsPenumbraCenter,
+              radius = tailsPenumbraRadius,
+            )
 
           val moltenBloomStroke = Stroke(width = (5.6f * sizeFactor).coerceAtLeast(2.8f))
           val moltenRingStroke = Stroke(width = (2.5f * sizeFactor).coerceAtLeast(1.4f))
@@ -464,33 +488,20 @@ fun EclipseCoinFaceArt(
                 style = moltenHairlineStroke,
               )
             } else {
-              // Tails: Deep black core matching dark face, with crisp scarlet corona rim & small crimson crescent
-              drawCircle(brush = discBrush, radius = innerRadius, center = center)
+              // Tails: Lighter crimson crescent moon along the left edge over the deep black eclipsed core
+              clipPath(tailsDiscClip) {
+                drawCircle(brush = tailsCrescentBrush, radius = innerRadius, center = center)
+                drawCircle(
+                  brush = tailsPenumbraBrush,
+                  radius = tailsPenumbraRadius,
+                  center = tailsPenumbraCenter,
+                )
+              }
               drawCircle(
                 color = HeadsMoltenCoreHairline,
                 radius = innerRadius * 1.004f,
                 center = center,
                 style = moltenHairlineStroke,
-              )
-
-              // Small crimson crescent emblem
-              drawArc(
-                color = Color(0xFFFB7185).copy(alpha = 0.42f),
-                startAngle = -55f,
-                sweepAngle = 215f,
-                useCenter = false,
-                topLeft = emblemTopLeft,
-                size = emblemSize,
-                style = emblemGlowStroke,
-              )
-              drawArc(
-                color = CrimsonCoronaColor,
-                startAngle = -55f,
-                sweepAngle = 215f,
-                useCenter = false,
-                topLeft = emblemTopLeft,
-                size = emblemSize,
-                style = emblemStroke,
               )
             }
           }

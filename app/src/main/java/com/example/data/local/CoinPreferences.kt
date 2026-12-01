@@ -8,19 +8,16 @@ const val MAX_CUSTOM_PRESET_SLOTS = 5
 
 enum class AppThemeMode(
   val isSupporterTheme: Boolean = false,
-  val includedInKeeperTier: Boolean = false,
   val productId: String? = null,
 ) {
-  NIGHT(isSupporterTheme = false, includedInKeeperTier = false, productId = null),
-  DAY(isSupporterTheme = false, includedInKeeperTier = false, productId = null),
+  NIGHT(isSupporterTheme = false, productId = null),
+  DAY(isSupporterTheme = false, productId = null),
   KOI_POND(
     isSupporterTheme = true,
-    includedInKeeperTier = true,
     productId = SupporterProductIds.THEME_KOI_POND,
   ),
   BLOOD_ECLIPSE(
     isSupporterTheme = true,
-    includedInKeeperTier = true,
     productId = SupporterProductIds.THEME_BLOOD_ECLIPSE,
   ),
 }
@@ -63,21 +60,14 @@ data class CoinPreferences(
       (SupporterProductIds.MASTER_OF_FATE in purchasedTipIds) ||
         (BuildConfig.DEBUG && debugUnlockThemes)
 
-  val hasKeeperSupporterAccess: Boolean
-    get() =
-      hasMasterSupporterAccess ||
-        (SupporterProductIds.KEEPER_OF_FATE in purchasedTipIds)
-
   val hasAnySupporterTier: Boolean
     get() =
       isSupporter ||
-        (SupporterProductIds.KEEPER_OF_FATE in purchasedTipIds) ||
         (SupporterProductIds.MASTER_OF_FATE in purchasedTipIds)
 
   fun isThemeUnlocked(mode: AppThemeMode): Boolean {
     if (!mode.isSupporterTheme) return true
     if (hasMasterSupporterAccess) return true
-    if (hasKeeperSupporterAccess && mode.includedInKeeperTier) return true
     val themeProductId = mode.productId
     if (themeProductId != null && themeProductId in purchasedTipIds) return true
     return false

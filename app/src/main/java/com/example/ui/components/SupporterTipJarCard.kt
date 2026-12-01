@@ -51,13 +51,6 @@ private data class TipTierSpec(
 private val TipTiers =
   listOf(
     TipTierSpec(
-      productId = SupporterProductIds.KEEPER_OF_FATE,
-      titleRes = R.string.tip_tier_keeper_title,
-      descRes = R.string.tip_tier_keeper_desc,
-      fallbackPriceRes = R.string.tip_tier_keeper_price,
-      testTag = "tip_tier_keeper",
-    ),
-    TipTierSpec(
       productId = SupporterProductIds.MASTER_OF_FATE,
       titleRes = R.string.tip_tier_master_title,
       descRes = R.string.tip_tier_master_desc,
@@ -81,8 +74,6 @@ fun SupporterTipJarCard(
       !isSupporter -> stringResource(R.string.support_card_body)
       SupporterProductIds.MASTER_OF_FATE in preferences.purchasedTipIds ->
         stringResource(R.string.support_unlocked_master)
-      SupporterProductIds.KEEPER_OF_FATE in preferences.purchasedTipIds ->
-        stringResource(R.string.support_unlocked_keeper)
       else -> stringResource(R.string.support_unlocked_thanks)
     }
 

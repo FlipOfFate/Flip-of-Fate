@@ -31,7 +31,7 @@ class CoinSoundEngine(private val context: Context) {
   @Volatile private var released: Boolean = false
 
   private companion object {
-    const val MASTER_GAIN = 0.75f
+    const val MASTER_GAIN = 0.52f
   }
 
   init {

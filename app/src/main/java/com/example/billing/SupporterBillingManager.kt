@@ -30,12 +30,11 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 object SupporterProductIds {
-  const val KEEPER_OF_FATE = "tip_celestial_299"
   const val MASTER_OF_FATE = "tip_super_499"
   const val THEME_KOI_POND = "theme_koi_pond"
   const val THEME_BLOOD_ECLIPSE = "theme_blood_eclipse"
 
-  val TIP_TIERS = listOf(KEEPER_OF_FATE, MASTER_OF_FATE)
+  val TIP_TIERS = listOf(MASTER_OF_FATE)
   val THEME_PRODUCTS = listOf(THEME_KOI_POND, THEME_BLOOD_ECLIPSE)
   val ALL = TIP_TIERS + THEME_PRODUCTS
 }
