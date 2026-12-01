@@ -1,0 +1,47 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- Outer beveled silver rim -->
+  <path
+      android:fillColor="#7B899E"
+      android:pathData="M54,10 a44,44 0 1,1 0,88 a44,44 0 1,1 0,-88"/>
+  <path
+      android:fillColor="#CBD5E1"
+      android:pathData="M54,12 a42,42 0 1,1 0,84 a42,42 0 1,1 0,-84"/>
+  <!-- Subtle reeding rim ring -->
+  <path
+      android:strokeColor="#6B64748B"
+      android:strokeWidth="2.5"
+      android:pathData="M54,13.5 a40.5,40.5 0 1,1 0,81 a40.5,40.5 0 1,1 0,-81"/>
+  <!-- Recessed lunar disc -->
+  <path
+      android:fillColor="#E2E8F0"
+      android:pathData="M54,15.5 a38.5,38.5 0 1,1 0,77 a38.5,38.5 0 1,1 0,-77"/>
+  <!-- Lunar maria -->
+  <path
+      android:fillColor="#2994A3B8"
+      android:pathData="M43,31 a16,16 0 1,1 0,32 a16,16 0 1,1 0,-32"/>
+  <path
+      android:fillColor="#2294A3B8"
+      android:pathData="M65.5,49.5 a13,13 0 1,1 0,26 a13,13 0 1,1 0,-26"/>
+  <!-- Soft upper highlight -->
+  <path
+      android:fillColor="#88F8FAFC"
+      android:pathData="M44.5,24.5 a19,19 0 1,1 0,38 a19,19 0 1,1 0,-38"/>
+  <!-- 7 Lunar craters matching LightSideCraters -->
+  <path
+      android:fillColor="#4294A3B8"
+      android:pathData="M39.4,35.5 a5.4,5.4 0 1,1 0,10.8 a5.4,5.4 0 1,1 0,-10.8 M70.2,40.1 a3.9,3.9 0 1,1 0,7.8 a3.9,3.9 0 1,1 0,-7.8 M36.3,58.3 a4.2,4.2 0 1,1 0,8.4 a4.2,4.2 0 1,1 0,-8.4 M67.8,61.3 a5.8,5.8 0 1,1 0,11.6 a5.8,5.8 0 1,1 0,-11.6 M59.4,32.4 a3.1,3.1 0 1,1 0,6.2 a3.1,3.1 0 1,1 0,-6.2 M47.1,67.8 a3.5,3.5 0 1,1 0,7 a3.5,3.5 0 1,1 0,-7 M73.2,52.8 a2.7,2.7 0 1,1 0,5.4 a2.7,2.7 0 1,1 0,-5.4"/>
+  <!-- Inner minted ring -->
+  <path
+      android:strokeColor="#5C475569"
+      android:strokeWidth="1.2"
+      android:pathData="M54,18.8 a35.2,35.2 0 1,1 0,70.4 a35.2,35.2 0 1,1 0,-70.4"/>
+  <!-- Top crescent emblem -->
+  <path
+      android:strokeColor="#800F172A"
+      android:strokeWidth="1.2"
+      android:pathData="M55.8,24.5 A3.1,3.1 0 1,1 51.3,29.1"/>
+</vector>

@@ -1,0 +1,126 @@
+<resources>
+    <string name="app_name">Flip of Fate</string>
+
+    <!-- Navigation -->
+    <string name="nav_flip">Flip</string>
+    <string name="nav_dashboard">Stats</string>
+    <string name="nav_customize">Customize</string>
+
+    <!-- Flip Screen -->
+    <string name="flip_in_progress">Flipping…</string>
+    <string name="tap_to_flip_hint">Tap coin to flip</string>
+    <string name="coins_count_label">Coins to flip</string>
+    <plurals name="coins_count_value">
+        <item quantity="one">%1$d Coin</item>
+        <item quantity="other">%1$d Coins</item>
+    </plurals>
+    <string name="default_side_a">Heads</string>
+    <string name="default_side_b">Tails</string>
+    <string name="session_streak_reset">Reset</string>
+    <string name="session_streak_reset_cd">Reset session streak</string>
+
+    <!-- Customize Screen -->
+    <string name="customize_title">Coin Studio</string>
+    <string name="customize_subtitle">Switch themes, coin labels, presets, and audio</string>
+    <string name="live_preview_label">Live Preview (tap coin to flip sides)</string>
+    <string name="section_theme">Theme</string>
+    <string name="theme_night_title">Night Sky</string>
+    <string name="theme_night_subtitle">Moon coins &amp; stars</string>
+    <string name="theme_day_title">Warm Day</string>
+    <string name="theme_day_subtitle">Sun coins &amp; clouds</string>
+    <string name="theme_koi_pond_title">Koi Pond</string>
+    <string name="theme_koi_pond_subtitle">Lotus coin &amp; koi</string>
+    <string name="theme_blood_eclipse_title">Blood Eclipse</string>
+    <string name="theme_blood_eclipse_subtitle">Crimson &amp; midnight</string>
+    <string name="supporter_gift_cd">Supporter gift theme</string>
+    <string name="unlock_theme_pill">Unlock %1$s — %2$s</string>
+    <string name="theme_single_price">$0.99</string>
+    <string name="pick_of_fate_title">Pick of Fate</string>
+    <string name="pick_of_fate_subtitle">Select a random unlocked theme when opening the app</string>
+    <string name="debug_theme_tester_title">Test Supporter Themes</string>
+    <string name="debug_theme_tester_badge">DEBUG</string>
+    <string name="debug_theme_tester_subtitle">Unlock all supporter themes across Flip &amp; Stats (hidden in release builds)</string>
+    <string name="section_descriptions">Coin Side Descriptions</string>
+    <string name="side_a_label_hint">Side A Description</string>
+    <string name="side_b_label_hint">Side B Description</string>
+    <string name="quick_label_presets">Presets</string>
+    <string name="custom_preset_option">Custom</string>
+    <string name="custom_presets_saved_row">Saved Custom Presets</string>
+    <string name="custom_presets_sheet_title">Custom Presets</string>
+    <string name="custom_presets_sheet_subtitle">Save up to 5 label pairs for quick switching</string>
+    <string name="custom_preset_slot_title">Slot %1$d</string>
+    <string name="custom_preset_empty">Empty slot</string>
+    <string name="custom_preset_save_current">Save current</string>
+    <string name="custom_preset_create">Create</string>
+    <string name="custom_preset_edit_cd">Edit custom preset</string>
+    <string name="custom_preset_delete_cd">Delete custom preset</string>
+    <string name="custom_preset_dialog_title">Edit Slot %1$d</string>
+    <string name="save_preset">Save</string>
+    <string name="section_preferences">Flip Feel &amp; Audio</string>
+    <string name="haptic_feedback_title">Haptic Feedback</string>
+    <string name="haptic_feedback_subtitle">Vibrate when flipping and landing</string>
+    <string name="haptic_intensity_title">Haptic Intensity</string>
+    <string name="haptic_intensity_off_badge">Off</string>
+    <string name="mute_sound_cd">Mute sound effects</string>
+    <string name="unmute_sound_cd">Unmute sound effects</string>
+    <string name="sound_muted_badge">Muted</string>
+    <string name="sound_volume_title">Coin Sound Volume</string>
+    <string name="sound_volume_subtitle">Adjust coin toss and landing audio</string>
+    <string name="mute_audio_title">Mute Sound Effects</string>
+    <string name="reset_defaults">Reset to Defaults</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Supporter Tip Jar -->
+    <string name="support_card_title">Support Flip of Fate</string>
+    <string name="support_card_body">Flip of Fate is 100% free with no ads and no paywalled features. If you enjoy the app, leave a tip to support development and unlock Supporter Themes as a thank-you.</string>
+    <string name="support_unlocked_badge">Supporter</string>
+    <string name="support_unlocked_thanks">Thank you for supporting Flip of Fate!</string>
+    <string name="support_unlocked_master">Thank you for supporting Flip of Fate! All current &amp; future Supporter Themes are unlocked.</string>
+    <string name="support_unlocked_keeper">Thank you for supporting Flip of Fate! All current Supporter Themes are unlocked.</string>
+    <string name="tip_tier_keeper_title">Keeper of Fate</string>
+    <string name="tip_tier_keeper_desc">Unlocks all currently available supporter themes</string>
+    <string name="tip_tier_keeper_price">$2.99</string>
+    <string name="tip_tier_master_title">Master of Fate</string>
+    <string name="tip_tier_master_desc">Unlocks all currently available supporter themes + all future supporter themes</string>
+    <string name="tip_tier_master_price">$4.99</string>
+    <string name="tip_purchased_badge">Unlocked</string>
+    <string name="restore_purchases">Restore Purchases</string>
+    <string name="billing_thank_you">Thank you! Your theme unlock is now active.</string>
+    <string name="billing_pending">Purchase is pending confirmation in Google Play.</string>
+    <string name="billing_restore_none">No previous supporter purchases found.</string>
+    <string name="billing_unavailable">Google Play Billing is not available for this build yet.</string>
+
+    <!-- Dashboard Screen -->
+    <string name="dashboard_title">Stats</string>
+    <string name="total_coins_label">Total Flips</string>
+    <string name="light_side_label">Light Side</string>
+    <string name="dark_side_label">Dark Side</string>
+    <string name="yellow_sun_label">Yellow Sun</string>
+    <string name="orange_sun_label">Orange Sun</string>
+    <string name="jade_lotus_label">Jade Lotus</string>
+    <string name="koi_gold_label">Koi Gold</string>
+    <string name="crimson_corona_label">Crimson Corona</string>
+    <string name="shadowed_moon_label">Shadowed Moon</string>
+    <string name="outcome_split_title">Overall Totals</string>
+    <string name="best_streaks_title">Best Streaks</string>
+    <string name="best_streak_none">No streak yet</string>
+    <string name="best_streak_in_a_row">in a row</string>
+    <string name="clear_history">Reset Stats</string>
+    <string name="clear_history_dialog_title">Reset Global Stats?</string>
+    <string name="clear_history_dialog_body">This will permanently reset all saved flip totals across sessions.</string>
+    <string name="confirm_clear">Reset</string>
+    <string name="empty_stats_title">No flips recorded yet</string>
+    <string name="empty_stats_subtitle">Head to the Flip tab and toss your first coin to start tracking outcomes.</string>
+    <string name="go_to_flip">Flip a Coin</string>
+    <string name="history_cleared_snackbar">Stats reset</string>
+
+    <!-- Home Screen Widgets -->
+    <string name="widget_sun_coin_label">Sun Coin</string>
+    <string name="widget_moon_coin_label">Moon Coin</string>
+    <string name="widget_sun_coin_description">Tap to flip the Sun Coin on your home screen</string>
+    <string name="widget_moon_coin_description">Tap to flip the Moon Coin on your home screen</string>
+    <string name="widget_sun_coin_yellow_cd">Sun Coin showing Yellow Sun, tap to flip</string>
+    <string name="widget_sun_coin_orange_cd">Sun Coin showing Orange Sun, tap to flip</string>
+    <string name="widget_moon_coin_light_cd">Moon Coin showing Light Moon, tap to flip</string>
+    <string name="widget_moon_coin_dark_cd">Moon Coin showing Dark Moon, tap to flip</string>
+</resources>

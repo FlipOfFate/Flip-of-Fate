@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+  <!-- 16 alternating major & minor radiating sun rays matching SunCoinFaceArt -->
+  <path
+      android:fillColor="#F59E0B"
+      android:pathData="M99,54 L87.8,57.6 L92.1,69.8 L84.8,66.8 L85.8,85.8 L75.4,80.4 L69.8,92.1 L63.5,86.1 L54,99 L50.4,87.8 L38.2,92.1 L41.2,84.8 L22.2,85.8 L27.6,75.4 L15.9,69.8 L21.9,63.5 L9,54 L20.2,50.4 L15.9,38.2 L23.2,41.2 L22.2,22.2 L32.6,27.6 L38.2,15.9 L44.5,21.9 L54,9 L57.6,20.2 L69.8,15.9 L66.8,23.2 L85.8,22.2 L80.4,32.6 L92.1,38.2 L86.1,44.5 Z"/>
+  <!-- Outer beveled rim -->
+  <path
+      android:fillColor="#CA8A04"
+      android:pathData="M54,19 a35,35 0 1,1 0,70 a35,35 0 1,1 0,-70"/>
+  <path
+      android:fillColor="#FEF9C3"
+      android:fillAlpha="0.45"
+      android:pathData="M54,19.4 a34.6,34.6 0 1,1 0,69.2 a34.6,34.6 0 1,1 0,-69.2"/>
+  <path
+      android:fillColor="#FACC15"
+      android:pathData="M54,20 a34,34 0 1,1 0,68 a34,34 0 1,1 0,-68"/>
+  <!-- Recessed solar disc -->
+  <path
+      android:fillColor="#FACC15"
+      android:pathData="M54,23.5 a30.5,30.5 0 1,1 0,61 a30.5,30.5 0 1,1 0,-61"/>
+  <!-- Soft solar flares -->
+  <path
+      android:fillColor="#FFFBEB"
+      android:fillAlpha="0.38"
+      android:pathData="M46,33.5 a13,13 0 1,1 0,26 a13,13 0 1,1 0,-26"/>
+  <path
+      android:fillColor="#FFFBEB"
+      android:fillAlpha="0.28"
+      android:pathData="M62.5,53.5 a9,9 0 1,1 0,18 a9,9 0 1,1 0,-18"/>
+  <!-- Inner minted corona ring -->
+  <path
+      android:strokeColor="#59B45309"
+      android:strokeWidth="1.2"
+      android:pathData="M54,26.2 a27.8,27.8 0 1,1 0,55.6 a27.8,27.8 0 1,1 0,-55.6"/>
+  <!-- Top mini sun emblem -->
+  <path
+      android:fillColor="#85451A03"
+      android:pathData="M54,30.2 a2,2 0 1,1 0,4 a2,2 0 1,1 0,-4"/>
+  <path
+      android:strokeColor="#85451A03"
+      android:strokeWidth="0.9"
+      android:strokeLineCap="round"
+      android:pathData="M54,27.8 L54,28.9 M54,35.5 L54,36.6 M49.6,32.2 L50.7,32.2 M57.3,32.2 L58.4,32.2 M50.9,29.1 L51.7,29.9 M56.3,34.5 L57.1,35.3 M57.1,29.1 L56.3,29.9 M51.7,34.5 L50.9,35.3"/>
+</vector>
